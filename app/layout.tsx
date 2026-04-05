@@ -3,8 +3,8 @@ import { WalletProviderWrapper } from "./components/WalletProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "RWA Platform",
-  description: "Tokenize Real World Assets on Solana",
+  title: "Tessera",
+  description: "Fractional ownership of real-world assets on Solana",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
